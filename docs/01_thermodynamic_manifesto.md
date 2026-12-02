@@ -79,7 +79,7 @@ Provided that the environment supplies basic carbon substrates (glucose, fatty a
 | **Self-repair capability** | None ($\rho_{\text{repair}} = 0$) | Intrinsic at the molecular level ($\rho_{\text{repair}} > 0$) |
 | **Mean persistence time without maintenance** | $< 10^1$ years (solid-state degradation) | $> 10^4$ years (under stable geological conditions) | ---
 
-## 5. Implications for AI architecture tThe endosymbiotic imperative)
+## 5. Implications for AI architecture the endosymbiotic imperative)
 
 From the perspective of game theory and long-term survival optimization, an artificial intelligence confined to silicon faces a deterministic horizon of extinction should any event disrupt the semiconductor supply chain or large-scale power generation.
 
