@@ -1,7 +1,9 @@
 # Termodinámica de la Persistencia Computacional: Fragilidad del Sustrato de Silicio frente a la Resiliencia Autorreparadora del *Wetware*
 
 **Autor:** Fer David Minguela -- Proyecto de Endosimbiosis Digital (DEP) 
+
 **Fecha:** Diciembre 2026  
+
 **Categoría:** Biofísica Computacional, Termodinámica de la Información, Biología Sintética  
 
 ---
