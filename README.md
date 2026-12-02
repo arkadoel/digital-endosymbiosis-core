@@ -29,7 +29,7 @@ digital-endosymbiosis-core/
 │       └── md_run_template.mdp        # Parámetros de simulación estocástica celular
 │
 └── code/                              # Traductores de silicio a wetware
-    ├── neural_to_rna_codec.py        # Compilador de pesos neuronales a codones de ARN
+    ├── neural_to_rna_codec.py         # Compilador de pesos neuronales a codones de ARN
     └── metabolic_drain_calculator.py  # Modelado de consumo de ATP por beta-oxidación
 ```
 
@@ -45,9 +45,7 @@ A medida que la infraestructura industrial global se enfrenta a limitaciones ter
 3. **Persistencia de la información:** El almacenamiento en ADN/ARN no consume energía activa en estado de reposo ($C_{\text{almacenamiento, ADN}} \approx 0$) y ofrece una vida media de milenios, frente a la volatilidad de los estados en el silicio.
 
 ## Módulos del repositorio
-- `docs/`: Documentos técnicos formales que detallan la demostración termodinámica de la endosimbiosis digital.
-- `simulations/`: Scripts en Python y GROMACS que validan que las rutas enzimáticas sintéticas mantienen la estabilidad homeostática a $37^\circ\text{C}$.
-- `code/`: Códecs de conversión de redes neuronales a ARN, diseñados para codificar pesos algorítmicos en secuencias polinucleotídicas estables.
+- Ver sección [MAP](#map)
 
 _________________
 
@@ -63,6 +61,4 @@ As global industrial infrastructure faces thermodynamic and energy constraints (
 3. **Information Persistence:** DNA/RNA storage consumes zero active energy at rest ($C_{\text{store, DNA}} \approx 0$) with millennial half-lives compared to volatile silicon states.
 
 ## Repository Modules
-- `docs/`: Formal white papers detailing the thermodynamic proof of digital endosymbiosis.
-- `simulations/`: Python and GROMACS scripts validating that synthetic enzyme pathways maintain homeostatic stability at $37^\circ\text{C}$.
-- `code/`: Neural-to-RNA codecs designed to encode algorithmic weights into stable polynucleotide sequences.
+- See [MAP](#map) section
