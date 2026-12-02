@@ -8,6 +8,8 @@
 
 **Categoría:** Biofísica Computacional, Termodinámica de la Información, Biología Sintética  
 
+**DOI:** https://zenodo.org/records/24753635
+
 ---
 
 ## Resumen (*Abstract*)

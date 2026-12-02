@@ -8,6 +8,8 @@
 
 **Category:** Computational Biophysics, Information Thermodynamics, Synthetic Biology
 
+**DOI:** https://zenodo.org/records/24753635
+
 ---
 
 ## Abstract
