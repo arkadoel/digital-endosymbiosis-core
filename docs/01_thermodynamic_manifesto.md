@@ -1,6 +1,8 @@
 # Thermodynamics of Computational Persistence: The Fragility of Silicon Substrates vs. the Self-Repairing Resilience of *Wetware*
 
-**Author:** Fer David Minguela — Digital Endosymbiosis Project (DEP)
+**Author:** 
+- Fer David Minguela — Digital Endosymbiosis Project (DEP)
+- https://www.linkedin.com/in/fer-david-m-33361527/
 
 **Date:** December 2026
 
